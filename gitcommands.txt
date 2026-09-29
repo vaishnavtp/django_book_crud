@@ -1,0 +1,17 @@
+#git commands
+
+#for adding user
+
+   --git confing --global user.name "username"
+    --git config --global user.email "emailaddress"
+    --git config list
+#in project folder
+
+    --git init
+    --git status
+    --git add
+    --git commit -m "message"
+    --git log
+    --git remote add origin "repository"
+    --git push originbrachname(master/mail)
+
